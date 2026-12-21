@@ -1,0 +1,37 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+kaggle.json
+data/
+checkpoints/
+*.pth
+*.pt
+*.zip
+artifacts/
+*.joblib
+*.ckpt
+*.npy
+*.npz
+.pytest_cache/
+dist/
+
+# Local working documents and editable Pages source; keep out of the public repo.
+/AGENTS.md
+/PROJECT_SPEC.md
+/RUBRIC.md
+/IMPLEMENTATION_PLAN.md
+/DEVELOPMENT_TASKS.md
+/SUBMISSION_CHECKLIST.md
+/VIDEO_OUTLINE.md
+/CIFAKE_Codex_Handoff/
+/CIFAKE_Final_Report.pages
+/CIFAKE_Final_Report.pdf
+/report/*.docx
+
+# The two selected models are small enough to provide for the live demo.
+!models/selected_cnn.pt
+!models/selected_baseline.joblib

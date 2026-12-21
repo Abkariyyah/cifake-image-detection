@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-12-21T06:30:57.428258+00:00",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0"
+  },
+  "manifest_sha256": "9c9b4d646dccc2a6bc1fbd418dd1874b5b45a53cdc2001030b73e0f9e9ac7e59",
+  "fixture": false,
+  "smoke": false,
+  "seed": 42,
+  "model": "L2 logistic regression",
+  "solver": "lbfgs",
+  "C": 1.0,
+  "max_iter": 2000,
+  "n_iter": 1408,
+  "convergence_warnings": [],
+  "converged": true,
+  "training_seconds": 580.4959760870001,
+  "training_samples": 78961,
+  "validation_samples": 19741,
+  "validation_metrics": {
+    "accuracy": 0.6854262701990781,
+    "precision_fake": 0.682631633391952,
+    "recall_fake": 0.6774458474489272,
+    "f1_fake": 0.6800288540807914,
+    "confusion_matrix": [
+      [
+        6932,
+        3068
+      ],
+      [
+        3142,
+        6599
+      ]
+    ]
+  }
+}

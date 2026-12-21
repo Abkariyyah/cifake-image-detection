@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "manifest_sha256": "9c9b4d646dccc2a6bc1fbd418dd1874b5b45a53cdc2001030b73e0f9e9ac7e59",
+  "initial_history_sha256": "0c789e24c021dcd0aac0cf2280654bfc202ecd8b685f33abc6ef53f60dbb90d3",
+  "observed_curve_evidence": "The initial CNN achieved its lowest validation loss of 0.1433 at epoch 12. Between epochs 12 and 15, training loss decreased from 0.0895 to 0.0737, while validation loss increased from 0.1433 to 0.1684. The training-validation accuracy gap increased from 1.69 to 2.65 percentage points.",
+  "rationale": "The divergence between training and validation performance suggests emerging overfitting. Dropout is increased from 0.5 to 0.6 to investigate whether stronger regularization improves generalization. All other training parameters remain unchanged to isolate the effect of dropout.",
+  "changed_parameters": {
+    "dropout": {
+      "initial": 0.5,
+      "adjusted": 0.6
+    }
+  }
+}

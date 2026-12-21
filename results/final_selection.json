@@ -1,0 +1,26 @@
+{
+  "selection_split": "validation",
+  "baseline_relative_dir": "continuation/baseline_max_iter_2000",
+  "cnn_relative_dir": "cnn_adjusted",
+  "manifest_sha256": "9c9b4d646dccc2a6bc1fbd418dd1874b5b45a53cdc2001030b73e0f9e9ac7e59",
+  "official_test_manifest_sha256": "6e71ea052e9aee8c8de2761b7c611eebaea76e1e48f1718ac9a168f8fcabf8d2",
+  "baseline_model_sha256": "9493e1f19531fe04d53a9fa5ec79d603ccd3312dd2f9cb2e603a95f8a5fb3024",
+  "baseline_run_sha256": "8369e75c0bb54d3b1a9d65cd1c5c00052338f934747a6056f261e00c6c036081",
+  "baseline_configuration_sha256": "069cf371bf2c0c6361d84452a30a8c99c0deafe28d44463dfc40ec8293c30d04",
+  "cnn_checkpoint_sha256": "bb688cc01ffad67e0f5179ee78a0e3671251c3ca94811d91c0ee362389f666b8",
+  "cnn_run_sha256": "06ec5554c20540d39e8a2420d3feb815d7bcf232cba8605ee66bd24101d8f4e9",
+  "cnn_best_epoch": 14,
+  "cnn_dropout": 0.6,
+  "prior_cnn_selection_sha256": "047c1636cb2de2f2729dbf762589249886c676a557de5b51d7d1b40cc1255490",
+  "validation_metrics_relative_path": "continuation/validation_baseline_max_iter_2000/metrics.json",
+  "validation_metrics_sha256": "0a606ea5ae445eb90f31364885966cfbfa21df1dc819466ed17325d15b19e736",
+  "variants": [
+    "clean",
+    "blur_0.5",
+    "blur_1",
+    "jpeg_70",
+    "jpeg_30"
+  ],
+  "reason": "Converged logistic regression selected after an increased iteration limit; the adjusted CNN was selected previously from validation loss.",
+  "created_utc": "2026-12-21T06:53:46.927839+00:00"
+}

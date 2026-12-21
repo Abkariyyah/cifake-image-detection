@@ -1,0 +1,36 @@
+{
+  "data_root": "/kaggle/input/cifake-real-and-ai-generated-synthetic-images",
+  "fixture": false,
+  "seed": 42,
+  "split_method": "stratified 80/20 after exact RGB-pixel deduplication",
+  "raw_counts": {
+    "train": {
+      "REAL": 50000,
+      "FAKE": 50000
+    },
+    "test": {
+      "REAL": 10000,
+      "FAKE": 10000
+    }
+  },
+  "retained_counts": {
+    "train": {
+      "REAL": 40000,
+      "FAKE": 38961
+    },
+    "validation": {
+      "REAL": 10000,
+      "FAKE": 9741
+    }
+  },
+  "excluded_training_counts": {
+    "duplicate_training_pixels": 920,
+    "matches_official_test": 378
+  },
+  "official_test_duplicate_groups": 38,
+  "cross_split_pixel_overlap": 0,
+  "cross_split_path_overlap": 0,
+  "train_validation_manifest_sha256": "9c9b4d646dccc2a6bc1fbd418dd1874b5b45a53cdc2001030b73e0f9e9ac7e59",
+  "official_test_manifest_sha256": "6e71ea052e9aee8c8de2761b7c611eebaea76e1e48f1718ac9a168f8fcabf8d2",
+  "pixel_hash_method": "SHA-256 of decoded 32x32 RGB bytes"
+}
