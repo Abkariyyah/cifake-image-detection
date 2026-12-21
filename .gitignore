@@ -31,6 +31,7 @@ dist/
 /CIFAKE_Final_Report.pages
 /CIFAKE_Final_Report.pdf
 /report/*.docx
+/report/CIFAKE_Final_Report_3pages.pdf
 
 # The two selected models are small enough to provide for the live demo.
 !models/selected_cnn.pt
